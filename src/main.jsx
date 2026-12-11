@@ -269,7 +269,7 @@ function App() {
 
               <div className="action">
                 <div className="person">
-                <div className="name-tag">Viiishaaal kutta 😂</div>
+                <div className="name-tag">Viiishaaal 😂</div>
 
                   <div className="person-body">
                     <div className="hair" />
